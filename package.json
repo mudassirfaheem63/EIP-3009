@@ -1,0 +1,1 @@
+{"author":"","dependencies":{"ethers":"^6.17.0"},"description":"Assignment 13: EIP-3009 transfer with authorization signing with ethers.js (Sepolia USDC)","keywords":[],"license":"ISC","main":"eip3009.js","name":"13-eip3009-ethers","scripts":{"sign":"node --env-file=.env eip3009.js sign","submit":"node --env-file=.env eip3009.js submit"},"type":"commonjs","version":"1.0.0"}
